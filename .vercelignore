@@ -1,0 +1,18 @@
+# Local build & environment artifacts
+.next
+.next-dev
+.env
+.env*.local
+coverage
+
+# Reference source PDFs and non-runtime files
+Source Database
+docs
+flows
+scripts
+supabase
+tests
+.github
+PRD-*.md
+README.md
+vitest.config.mjs
